@@ -62,3 +62,129 @@ Para limites maiores (5000 req/hora vs 60), adicione um token pessoal do GitHub 
 - Express.js
 - TailwindCSS
 - Axios
+
+---
+
+# GitUniverse (English)
+
+An interactive 3D visualization of the GitHub universe, where repositories are planets orbiting solar systems based on users. Explore planets, filter by language, and expand the universe with real GitHub data.
+
+## Features
+
+- **3D Visualization**: Planets orbiting solar systems in real-time
+- **Language Filter**: Highlight planets of a specific language
+- **User Search**: Add new solar systems by searching GitHub users
+- **Universe Expansion**: Automatically add planets from famous users
+- **Spaceship Mode**: Pilot a ship in zero gravity
+- **GitHub Token Support**: Increase API limits for faster expansions
+
+## Run Locally
+
+**Prerequisites:** Node.js 18+
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Run the app:
+   ```bash
+   npm run dev
+   ```
+
+3. Open http://localhost:3001 in your browser
+
+## Deploy on Render.com
+
+To deploy on Render.com:
+
+- **Root Directory**: Leave empty (repository root)
+- **Build Command**: `npm install && npm run build`
+- **Start Command**: `npm run dev`
+- **Instance Type**: Starter (or higher for more resources)
+
+The app will be accessible via Render URL after deployment.
+
+## Project Structure
+
+- `src/`: React/TypeScript source code
+- `server.ts`: Express server with GitHub API
+- `planets.json`: Local planets database
+- `vite.config.ts`: Vite configuration
+- `tailwind.config.js`: TailwindCSS configuration
+
+## GitHub API
+
+For higher limits (5000 req/hour vs 60), add a personal GitHub token in the app field. Create at: https://github.com/settings/tokens (scope `public_repo`).
+
+## Technologies
+
+- React 19 + TypeScript
+- Three.js + React Three Fiber
+- Vite
+- Express.js
+- TailwindCSS
+- Axios
+
+---
+
+# GitUniverse (Español)
+
+Una visualización 3D interactiva del universo GitHub, donde los repositorios son planetas orbitando sistemas solares basados en usuarios. Explora planetas, filtra por lenguaje y expande el universo con datos reales de GitHub.
+
+## Características
+
+- **Visualización 3D**: Planetas orbitando sistemas solares en tiempo real
+- **Filtro por Lenguaje**: Resalta planetas de un lenguaje específico
+- **Búsqueda de Usuarios**: Agrega nuevos sistemas solares buscando usuarios de GitHub
+- **Expansión del Universo**: Agrega planetas automáticamente de usuarios famosos
+- **Modo Nave**: Pilotea una nave en gravedad cero
+- **Soporte de Token GitHub**: Aumenta límites de API para expansiones más rápidas
+
+## Ejecutar Localmente
+
+**Prerrequisitos:** Node.js 18+
+
+1. Instala las dependencias:
+   ```bash
+   npm install
+   ```
+
+2. Ejecuta la app:
+   ```bash
+   npm run dev
+   ```
+
+3. Abre http://localhost:3001 en tu navegador
+
+## Desplegar en Render.com
+
+Para desplegar en Render.com:
+
+- **Directorio Raíz**: Déjalo vacío (raíz del repositorio)
+- **Comando de Construcción**: `npm install && npm run build`
+- **Comando de Inicio**: `npm run dev`
+- **Tipo de Instancia**: Starter (o superior para más recursos)
+
+La app estará accesible vía URL de Render después del despliegue.
+
+## Estructura del Proyecto
+
+- `src/`: Código fuente React/TypeScript
+- `server.ts`: Servidor Express con API GitHub
+- `planets.json`: Base de datos local de planetas
+- `vite.config.ts`: Configuración Vite
+- `tailwind.config.js`: Configuración TailwindCSS
+
+## API GitHub
+
+Para límites más altos (5000 req/hora vs 60), agrega un token personal de GitHub en el campo de la app. Crea en: https://github.com/settings/tokens (alcance `public_repo`).
+
+## Tecnologías
+
+- React 19 + TypeScript
+- Three.js + React Three Fiber
+- Vite
+- Express.js
+- TailwindCSS
+- Axios
