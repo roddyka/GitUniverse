@@ -2,6 +2,8 @@
 
 Uma visualização 3D interativa do universo GitHub, onde repositórios são planetas orbitando sistemas solares baseados em usuários. Explore planetas, filtre por linguagem, e expanda o universo com dados reais do GitHub.
 
+Baseado em [The Git City](https://www.thegitcity.com/) como exemplo.
+
 <div align="center">
 <img width="1200" height="475" alt="GitUniverse Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
@@ -69,6 +71,8 @@ Para limites maiores (5000 req/hora vs 60), adicione um token pessoal do GitHub 
 
 An interactive 3D visualization of the GitHub universe, where repositories are planets orbiting solar systems based on users. Explore planets, filter by language, and expand the universe with real GitHub data.
 
+Based on [The Git City](https://www.thegitcity.com/) as an example.
+
 ## Features
 
 - **3D Visualization**: Planets orbiting solar systems in real-time
@@ -131,6 +135,8 @@ For higher limits (5000 req/hour vs 60), add a personal GitHub token in the app 
 # GitUniverse (Español)
 
 Una visualización 3D interactiva del universo GitHub, donde los repositorios son planetas orbitando sistemas solares basados en usuarios. Explora planetas, filtra por lenguaje y expande el universo con datos reales de GitHub.
+
+Basado en [The Git City](https://www.thegitcity.com/) como ejemplo.
 
 ## Características
 
