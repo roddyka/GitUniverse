@@ -1,20 +1,64 @@
+# GitUniverse
+
+Uma visualização 3D interativa do universo GitHub, onde repositórios são planetas orbitando sistemas solares baseados em usuários. Explore planetas, filtre por linguagem, e expanda o universo com dados reais do GitHub.
+
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="GitUniverse Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+## Funcionalidades
 
-This contains everything you need to run your app locally.
+- **Visualização 3D**: Planetas orbitando sistemas solares em tempo real
+- **Filtro por Linguagem**: Destaque planetas de uma linguagem específica
+- **Busca de Usuários**: Adicione novos sistemas solares pesquisando usuários do GitHub
+- **Expansão do Universo**: Adicione planetas automaticamente de usuários famosos
+- **Modo Nave**: Pilote uma nave em gravidade zero
+- **Suporte a Token GitHub**: Aumente limites de API para expansões mais rápidas
 
-View your app in AI Studio: https://ai.studio/apps/0078046a-9e3a-4269-8a74-203bb4486860
+## Rodar Localmente
 
-## Run Locally
+**Pré-requisitos:** Node.js 18+
 
-**Prerequisites:**  Node.js
+1. Instale as dependências:
+   ```bash
+   npm install
+   ```
 
+2. Rode o app:
+   ```bash
+   npm run dev
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. Abra http://localhost:3001 no navegador
+
+## Deploy no Render.com
+
+Para deployar no Render.com:
+
+- **Root Directory**: Deixe vazio (raiz do repositório)
+- **Build Command**: `npm install && npm run build`
+- **Start Command**: `npm run dev`
+- **Instance Type**: Starter (ou superior para mais recursos)
+
+O app será acessível via URL do Render após o deploy.
+
+## Estrutura do Projeto
+
+- `src/`: Código fonte React/TypeScript
+- `server.ts`: Servidor Express com API GitHub
+- `planets.json`: Banco de dados local de planetas
+- `vite.config.ts`: Configuração Vite
+- `tailwind.config.js`: Configuração TailwindCSS
+
+## API GitHub
+
+Para limites maiores (5000 req/hora vs 60), adicione um token pessoal do GitHub no campo do app. Crie em: https://github.com/settings/tokens (escopo `public_repo`).
+
+## Tecnologias
+
+- React 19 + TypeScript
+- Three.js + React Three Fiber
+- Vite
+- Express.js
+- TailwindCSS
+- Axios
