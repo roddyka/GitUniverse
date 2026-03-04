@@ -1,0 +1,2300 @@
+[
+  {
+    "id": 1,
+    "name": "react",
+    "full_name": "facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "stars": 220000,
+    "forks": 45000,
+    "language": "JavaScript",
+    "owner": "facebook",
+    "url": "https://github.com/facebook/react",
+    "population": 265000,
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": 2,
+    "name": "three.js",
+    "full_name": "mrdoob/three.js",
+    "description": "JavaScript 3D Library.",
+    "stars": 98000,
+    "forks": 34000,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/three.js",
+    "population": 132000,
+    "position": [
+      40,
+      20,
+      -30
+    ]
+  },
+  {
+    "id": 279520266,
+    "name": "AsteroidsGameMaker2",
+    "full_name": "roddyka/AsteroidsGameMaker2",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "Game Maker Language",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/AsteroidsGameMaker2",
+    "population": 2
+  },
+  {
+    "id": 888349185,
+    "name": "Kubernets.sh",
+    "full_name": "roddyka/Kubernets.sh",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "Shell",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/Kubernets.sh",
+    "population": 2
+  },
+  {
+    "id": 909075147,
+    "name": "ExportDB-for-Kubernets",
+    "full_name": "roddyka/ExportDB-for-Kubernets",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "Python",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/ExportDB-for-Kubernets",
+    "population": 2
+  },
+  {
+    "id": 897461719,
+    "name": "AoC2024",
+    "full_name": "roddyka/AoC2024",
+    "description": "Participating on Advent of Code",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/AoC2024",
+    "population": 1
+  },
+  {
+    "id": 895166863,
+    "name": "ChatTheejs",
+    "full_name": "roddyka/ChatTheejs",
+    "description": "Study about a online \"game\" socket and express",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/ChatTheejs",
+    "population": 1
+  },
+  {
+    "id": 891422153,
+    "name": "20-Second-Game-Jam-2024",
+    "full_name": "roddyka/20-Second-Game-Jam-2024",
+    "description": "Study and test about 20 second game",
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/20-Second-Game-Jam-2024",
+    "population": 1
+  },
+  {
+    "id": 888327554,
+    "name": "Docker-PS---Electron",
+    "full_name": "roddyka/Docker-PS---Electron",
+    "description": "This is a study about Electron, using docker commands to list and show your running images",
+    "stars": 1,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/Docker-PS---Electron",
+    "population": 2
+  },
+  {
+    "id": 888332521,
+    "name": "Drupal-Easy-run-.sh-",
+    "full_name": "roddyka/Drupal-Easy-run-.sh-",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "Shell",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/Drupal-Easy-run-.sh-",
+    "population": 1
+  },
+  {
+    "id": 305474327,
+    "name": "blackjackPhaserJS",
+    "full_name": "roddyka/blackjackPhaserJS",
+    "description": "Um pequeno blackjack (21) feito em phaser game development",
+    "stars": 2,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/blackjackPhaserJS",
+    "population": 5
+  },
+  {
+    "id": 253903709,
+    "name": "phaser",
+    "full_name": "roddyka/phaser",
+    "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/phaser",
+    "population": 1
+  },
+  {
+    "id": 658795182,
+    "name": "multiplerequestsUNITYPOSTMAN",
+    "full_name": "roddyka/multiplerequestsUNITYPOSTMAN",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "C#",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/multiplerequestsUNITYPOSTMAN",
+    "population": 1
+  },
+  {
+    "id": 649669708,
+    "name": "laravel_rent",
+    "full_name": "roddyka/laravel_rent",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/laravel_rent",
+    "population": 1
+  },
+  {
+    "id": 648575651,
+    "name": "laravelsimpleproject",
+    "full_name": "roddyka/laravelsimpleproject",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/laravelsimpleproject",
+    "population": 1
+  },
+  {
+    "id": 647449135,
+    "name": "creativeWebDevelopment",
+    "full_name": "roddyka/creativeWebDevelopment",
+    "description": "Basic course about creative development",
+    "stars": 0,
+    "forks": 0,
+    "language": "CSS",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/creativeWebDevelopment",
+    "population": 1
+  },
+  {
+    "id": 647952674,
+    "name": "TemaCreativeDevelopmentWordpress",
+    "full_name": "roddyka/TemaCreativeDevelopmentWordpress",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "CSS",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/TemaCreativeDevelopmentWordpress",
+    "population": 1
+  },
+  {
+    "id": 641086554,
+    "name": "fakeApiJson",
+    "full_name": "roddyka/fakeApiJson",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/fakeApiJson",
+    "population": 1
+  },
+  {
+    "id": 480369040,
+    "name": "gamemaker-web3",
+    "full_name": "roddyka/gamemaker-web3",
+    "description": "Simple example of how to link Gamemaker Studio with web3.js via the HTML5 export.",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/gamemaker-web3",
+    "population": 1
+  },
+  {
+    "id": 282983891,
+    "name": "gitPhaserFirebaseRTS",
+    "full_name": "roddyka/gitPhaserFirebaseRTS",
+    "description": null,
+    "stars": 2,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/gitPhaserFirebaseRTS",
+    "population": 3
+  },
+  {
+    "id": 583259435,
+    "name": "threejsbasic",
+    "full_name": "roddyka/threejsbasic",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/threejsbasic",
+    "population": 1
+  },
+  {
+    "id": 582335445,
+    "name": "shopify_theme",
+    "full_name": "roddyka/shopify_theme",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "Liquid",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/shopify_theme",
+    "population": 1
+  },
+  {
+    "id": 577855788,
+    "name": "SOLID_PHP",
+    "full_name": "roddyka/SOLID_PHP",
+    "description": "Case study about SOLID principles (separated by projects)",
+    "stars": 0,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/SOLID_PHP",
+    "population": 1
+  },
+  {
+    "id": 577467077,
+    "name": "PHP_KeplerNASA_HabitblePlanets_Project",
+    "full_name": "roddyka/PHP_KeplerNASA_HabitblePlanets_Project",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/PHP_KeplerNASA_HabitblePlanets_Project",
+    "population": 1
+  },
+  {
+    "id": 319947913,
+    "name": "Phaser3-PlayerMovement",
+    "full_name": "roddyka/Phaser3-PlayerMovement",
+    "description": "Tutorial about player movements using keyboard and other keys to move / jump, using physics and a little bit of Javascript!",
+    "stars": 1,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/Phaser3-PlayerMovement",
+    "population": 3
+  },
+  {
+    "id": 310106029,
+    "name": "Phaser-e-PhaserEditor2D-DuckHunt",
+    "full_name": "roddyka/Phaser-e-PhaserEditor2D-DuckHunt",
+    "description": "A minigame called duck hunt using phaser and phasereditor2d.",
+    "stars": 1,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/Phaser-e-PhaserEditor2D-DuckHunt",
+    "population": 2
+  },
+  {
+    "id": 304290803,
+    "name": "spotLightPhaserJS",
+    "full_name": "roddyka/spotLightPhaserJS",
+    "description": "Um pequeno exemplo de um ponto de luz ou lanterna guiada pelo mouse usando Phaser JS ",
+    "stars": 1,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/spotLightPhaserJS",
+    "population": 2
+  },
+  {
+    "id": 575400442,
+    "name": "php-exercises-challenge",
+    "full_name": "roddyka/php-exercises-challenge",
+    "description": "This is a challenge using vanilla PHP",
+    "stars": 0,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/php-exercises-challenge",
+    "population": 1
+  },
+  {
+    "id": 571291571,
+    "name": "planets_node",
+    "full_name": "roddyka/planets_node",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/planets_node",
+    "population": 1
+  },
+  {
+    "id": 536225379,
+    "name": "bingo-unity",
+    "full_name": "roddyka/bingo-unity",
+    "description": "Jogo do Bingo",
+    "stars": 0,
+    "forks": 0,
+    "language": "ASP.NET",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/bingo-unity",
+    "population": 1
+  },
+  {
+    "id": 254358694,
+    "name": "phaser_game",
+    "full_name": "roddyka/phaser_game",
+    "description": null,
+    "stars": 4,
+    "forks": 7,
+    "language": "JavaScript",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/phaser_game",
+    "population": 12
+  },
+  {
+    "id": 526622512,
+    "name": "hypersocialtest",
+    "full_name": "roddyka/hypersocialtest",
+    "description": "This is a Hyper Social game test using Unity",
+    "stars": 0,
+    "forks": 0,
+    "language": "ShaderLab",
+    "owner": "roddyka",
+    "url": "https://github.com/roddyka/hypersocialtest",
+    "population": 1
+  },
+  {
+    "id": 1137038093,
+    "name": "HunspellColorize",
+    "full_name": "torvalds/HunspellColorize",
+    "description": "Wrapper around 'less' to colorize spelling mistakes using Hunspell",
+    "stars": 310,
+    "forks": 12,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/HunspellColorize",
+    "population": 323,
+    "position": [
+      -124.45967955357781,
+      -96.2066161337622,
+      120.27697423015127
+    ]
+  },
+  {
+    "id": 1130786764,
+    "name": "AudioNoise",
+    "full_name": "torvalds/AudioNoise",
+    "description": "Random digital audio effects",
+    "stars": 4264,
+    "forks": 200,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/AudioNoise",
+    "population": 4465,
+    "position": [
+      21.681655525114962,
+      -96.20730227303889,
+      167.04503965044165
+    ]
+  },
+  {
+    "id": 1058343058,
+    "name": "GuitarPedal",
+    "full_name": "torvalds/GuitarPedal",
+    "description": "Linus learns analog circuits",
+    "stars": 1797,
+    "forks": 63,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/GuitarPedal",
+    "population": 1861,
+    "position": [
+      58.62719038809692,
+      -54.686130077779005,
+      -116.2487666846264
+    ]
+  },
+  {
+    "id": 940929652,
+    "name": "1590A",
+    "full_name": "torvalds/1590A",
+    "description": "Random odd guitar pedal design in kicad",
+    "stars": 546,
+    "forks": 21,
+    "language": "OpenSCAD",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/1590A",
+    "population": 568,
+    "position": [
+      172.54685796191245,
+      -85.92904117341682,
+      -21.13520836747549
+    ]
+  },
+  {
+    "id": 519408694,
+    "name": "libgit2",
+    "full_name": "torvalds/libgit2",
+    "description": "A cross-platform, linkable library implementation of Git that you can use in your application.",
+    "stars": 340,
+    "forks": 26,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/libgit2",
+    "population": 367,
+    "position": [
+      -30.67993891407159,
+      18.87142719105901,
+      -46.32135300224283
+    ]
+  },
+  {
+    "id": 117900805,
+    "name": "uemacs",
+    "full_name": "torvalds/uemacs",
+    "description": "Random version of microemacs with my private modificatons",
+    "stars": 1919,
+    "forks": 300,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/uemacs",
+    "population": 2220,
+    "position": [
+      -173.56763284792765,
+      -79.02082424467669,
+      -4.314066645784642
+    ]
+  },
+  {
+    "id": 113099837,
+    "name": "pesconvert",
+    "full_name": "torvalds/pesconvert",
+    "description": "Brother PES file converter",
+    "stars": 550,
+    "forks": 74,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/pesconvert",
+    "population": 625,
+    "position": [
+      52.112568680213215,
+      74.02884984861866,
+      189.3199217868058
+    ]
+  },
+  {
+    "id": 86106493,
+    "name": "test-tlb",
+    "full_name": "torvalds/test-tlb",
+    "description": "Stupid memory latency and TLB tester",
+    "stars": 951,
+    "forks": 215,
+    "language": "C",
+    "owner": "torvalds",
+    "url": "https://github.com/torvalds/test-tlb",
+    "population": 1167,
+    "position": [
+      157.18458955154588,
+      33.356969710924034,
+      174.17514944939558
+    ]
+  },
+  {
+    "id": 1166577245,
+    "name": "hono",
+    "full_name": "gaearon/hono",
+    "description": "Web framework built on Web Standards",
+    "stars": 1,
+    "forks": 0,
+    "language": null,
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/hono",
+    "population": 2,
+    "position": [
+      -17.120182107924542,
+      88.43064834085807,
+      42.885404692725345
+    ]
+  },
+  {
+    "id": 1161202704,
+    "name": "react-udv-bug",
+    "full_name": "gaearon/react-udv-bug",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "TypeScript",
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/react-udv-bug",
+    "population": 2,
+    "position": [
+      17.57635501939072,
+      -91.76511515122772,
+      133.01684047685143
+    ]
+  },
+  {
+    "id": 1149865784,
+    "name": "atproto-website",
+    "full_name": "gaearon/atproto-website",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/atproto-website",
+    "population": 1,
+    "position": [
+      -42.3650869564141,
+      -0.4106805912091449,
+      -109.87495738840644
+    ]
+  },
+  {
+    "id": 1133512901,
+    "name": "mariozechner.at",
+    "full_name": "gaearon/mariozechner.at",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/mariozechner.at",
+    "population": 1,
+    "position": [
+      -193.68561452878276,
+      -90.00753896004818,
+      73.80646019932948
+    ]
+  },
+  {
+    "id": 1132846148,
+    "name": "woodshed",
+    "full_name": "gaearon/woodshed",
+    "description": "Create, run, rate, and iterate on your Claude Skills",
+    "stars": 63,
+    "forks": 0,
+    "language": "TypeScript",
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/woodshed",
+    "population": 64,
+    "position": [
+      22.19982999617578,
+      25.192082041636876,
+      22.970420256499402
+    ]
+  },
+  {
+    "id": 1117431271,
+    "name": "rscexplorer",
+    "full_name": "gaearon/rscexplorer",
+    "description": "A tool for people curious about the React Server Components protocol",
+    "stars": 1071,
+    "forks": 29,
+    "language": "TypeScript",
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/rscexplorer",
+    "population": 1101,
+    "position": [
+      -143.48783294596163,
+      71.19692431009375,
+      190.41938909000828
+    ]
+  },
+  {
+    "id": 1115384523,
+    "name": "indigo",
+    "full_name": "gaearon/indigo",
+    "description": "Go source code for Bluesky's atproto services.",
+    "stars": 5,
+    "forks": 0,
+    "language": null,
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/indigo",
+    "population": 6,
+    "position": [
+      109.29674637491864,
+      -92.1889254987327,
+      -60.30532914787577
+    ]
+  },
+  {
+    "id": 1106919057,
+    "name": "next-bug-repro",
+    "full_name": "gaearon/next-bug-repro",
+    "description": null,
+    "stars": 3,
+    "forks": 0,
+    "language": "TypeScript",
+    "owner": "gaearon",
+    "url": "https://github.com/gaearon/next-bug-repro",
+    "population": 4,
+    "position": [
+      -181.87874052614558,
+      -43.569204698552525,
+      79.03070174470663
+    ]
+  },
+  {
+    "id": 1157971652,
+    "name": "three-descent",
+    "full_name": "mrdoob/three-descent",
+    "description": "A WIP port of Descent to Three.js.",
+    "stars": 68,
+    "forks": 4,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/three-descent",
+    "population": 73,
+    "position": [
+      -119.19709274543715,
+      -0.3938676453073775,
+      -194.47015239678498
+    ]
+  },
+  {
+    "id": 1152084936,
+    "name": "jsxm",
+    "full_name": "mrdoob/jsxm",
+    "description": "FastTracker 2 .xm module player in Javascript",
+    "stars": 5,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/jsxm",
+    "population": 7,
+    "position": [
+      -195.40360010741472,
+      -98.71311179644971,
+      106.3820256393309
+    ]
+  },
+  {
+    "id": 1142871955,
+    "name": "three-quake",
+    "full_name": "mrdoob/three-quake",
+    "description": "A port of Quake to Three.js.",
+    "stars": 298,
+    "forks": 29,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/three-quake",
+    "population": 328,
+    "position": [
+      71.38359101886547,
+      64.89984343371708,
+      -55.00120475064554
+    ]
+  },
+  {
+    "id": 1124768709,
+    "name": "webxr-webcam-emulator",
+    "full_name": "mrdoob/webxr-webcam-emulator",
+    "description": "Chrome extension that emulates WebXR head and hand tracking using MediaPipe and your webcam.",
+    "stars": 21,
+    "forks": 3,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/webxr-webcam-emulator",
+    "population": 25,
+    "position": [
+      -50.69166118041322,
+      -32.62750306215456,
+      -172.1486046203724
+    ]
+  },
+  {
+    "id": 1117245042,
+    "name": "swiftshader",
+    "full_name": "mrdoob/swiftshader",
+    "description": "SwiftShader is a high-performance CPU-based implementation of the Vulkan graphics API. Its goal is to provide hardware independence for advanced 3D graphics.",
+    "stars": 0,
+    "forks": 0,
+    "language": "C++",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/swiftshader",
+    "population": 1,
+    "position": [
+      11.569917300985555,
+      82.83516137874783,
+      -42.385576339950504
+    ]
+  },
+  {
+    "id": 1096878548,
+    "name": "chromecode",
+    "full_name": "mrdoob/chromecode",
+    "description": "Vibe coding extension for Chrome",
+    "stars": 27,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/chromecode",
+    "population": 30,
+    "position": [
+      10.34193193103059,
+      55.10821685031328,
+      90.05255581989093
+    ]
+  },
+  {
+    "id": 1093608500,
+    "name": "OpenJPH",
+    "full_name": "mrdoob/OpenJPH",
+    "description": "Open-source implementation of JPEG2000 Part-15 (or JPH or HTJ2K)",
+    "stars": 2,
+    "forks": 0,
+    "language": null,
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/OpenJPH",
+    "population": 3,
+    "position": [
+      -46.66308815836197,
+      41.785345877304934,
+      -131.52761523640325
+    ]
+  },
+  {
+    "id": 1089923894,
+    "name": "OpenUSD",
+    "full_name": "mrdoob/OpenUSD",
+    "description": "Universal Scene Description",
+    "stars": 2,
+    "forks": 0,
+    "language": null,
+    "owner": "mrdoob",
+    "url": "https://github.com/mrdoob/OpenUSD",
+    "population": 3,
+    "position": [
+      -85.00828432804761,
+      74.33535107314539,
+      155.29196073569142
+    ]
+  },
+  {
+    "id": 1151868257,
+    "name": "bun-vs-node-sea-startup",
+    "full_name": "yyx990803/bun-vs-node-sea-startup",
+    "description": null,
+    "stars": 38,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/bun-vs-node-sea-startup",
+    "population": 40,
+    "position": [
+      16.796296389870324,
+      -94.34345047427524,
+      -142.26118746317437
+    ]
+  },
+  {
+    "id": 1012450774,
+    "name": "react-router-tree-shaking-compare",
+    "full_name": "yyx990803/react-router-tree-shaking-compare",
+    "description": null,
+    "stars": 7,
+    "forks": 2,
+    "language": null,
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/react-router-tree-shaking-compare",
+    "population": 10,
+    "position": [
+      81.03950323126794,
+      49.517301499124635,
+      -198.84538426886965
+    ]
+  },
+  {
+    "id": 908156830,
+    "name": "bundle-vs-unbundle",
+    "full_name": "yyx990803/bundle-vs-unbundle",
+    "description": null,
+    "stars": 20,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/bundle-vs-unbundle",
+    "population": 22,
+    "position": [
+      -122.81248295130149,
+      90.43764491572173,
+      -169.51609530449812
+    ]
+  },
+  {
+    "id": 905526004,
+    "name": "bundle-size-benchmark",
+    "full_name": "yyx990803/bundle-size-benchmark",
+    "description": null,
+    "stars": 8,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/bundle-size-benchmark",
+    "population": 10,
+    "position": [
+      -157.27572532532025,
+      66.4694992596985,
+      170.33825577752592
+    ]
+  },
+  {
+    "id": 872308510,
+    "name": "opensourcepledge.com",
+    "full_name": "yyx990803/opensourcepledge.com",
+    "description": "We all depend on Open Source. Pay the maintainers by joining the Open Source Pledge.",
+    "stars": 15,
+    "forks": 1,
+    "language": null,
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/opensourcepledge.com",
+    "population": 17,
+    "position": [
+      132.89360648328756,
+      -25.834121657042353,
+      84.8899002594309
+    ]
+  },
+  {
+    "id": 843399175,
+    "name": "core",
+    "full_name": "yyx990803/core",
+    "description": "🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.",
+    "stars": 16,
+    "forks": 1,
+    "language": null,
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/core",
+    "population": 18,
+    "position": [
+      -12.635725862287561,
+      -36.15230172713009,
+      35.930332668517195
+    ]
+  },
+  {
+    "id": 823504217,
+    "name": "oxc-node-loader",
+    "full_name": "yyx990803/oxc-node-loader",
+    "description": null,
+    "stars": 27,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/oxc-node-loader",
+    "population": 30,
+    "position": [
+      24.650444184656273,
+      -13.550842588373335,
+      142.04541361676382
+    ]
+  },
+  {
+    "id": 820010748,
+    "name": "performance-compare",
+    "full_name": "yyx990803/performance-compare",
+    "description": "Performance compare for Farm, Webpack, Rspack, Turbopack and Vite",
+    "stars": 36,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "yyx990803",
+    "url": "https://github.com/yyx990803/performance-compare",
+    "population": 38,
+    "position": [
+      125.81731766304713,
+      31.301871174097997,
+      40.565675755658944
+    ]
+  },
+  {
+    "id": 284674472,
+    "name": "tj",
+    "full_name": "tj/tj",
+    "description": null,
+    "stars": 51,
+    "forks": 4,
+    "language": null,
+    "owner": "tj",
+    "url": "https://github.com/tj/tj",
+    "population": 56,
+    "position": [
+      193.1830092066094,
+      -76.5051949411038,
+      109.5371789613556
+    ]
+  },
+  {
+    "id": 280154782,
+    "name": "go-fixture",
+    "full_name": "tj/go-fixture",
+    "description": "Go assertions against test fixtures with nice line diffs, and an -update flag for updating fixture or \"golden\" files.",
+    "stars": 26,
+    "forks": 1,
+    "language": "Go",
+    "owner": "tj",
+    "url": "https://github.com/tj/go-fixture",
+    "population": 28,
+    "position": [
+      -61.082577542395015,
+      27.496582060465347,
+      -181.27403554509175
+    ]
+  },
+  {
+    "id": 279272655,
+    "name": "deno_website2",
+    "full_name": "tj/deno_website2",
+    "description": "deno.land website ",
+    "stars": 1,
+    "forks": 1,
+    "language": "TypeScript",
+    "owner": "tj",
+    "url": "https://github.com/tj/deno_website2",
+    "population": 3,
+    "position": [
+      171.3813434131721,
+      -64.1889144179204,
+      -36.48478223496889
+    ]
+  },
+  {
+    "id": 278853017,
+    "name": "go-buffer",
+    "full_name": "tj/go-buffer",
+    "description": "Generic buffer for batching entries, such as log events.",
+    "stars": 68,
+    "forks": 3,
+    "language": "Go",
+    "owner": "tj",
+    "url": "https://github.com/tj/go-buffer",
+    "population": 72,
+    "position": [
+      -16.117897466864406,
+      -65.94454733488,
+      144.34969469010096
+    ]
+  },
+  {
+    "id": 270703231,
+    "name": "spa",
+    "full_name": "tj/spa",
+    "description": "Tiny Single Page Application server for Go with `spa` command-line tool.",
+    "stars": 91,
+    "forks": 4,
+    "language": "Go",
+    "owner": "tj",
+    "url": "https://github.com/tj/spa",
+    "population": 96,
+    "position": [
+      146.40131784186946,
+      -77.6427718526496,
+      89.17720173397478
+    ]
+  },
+  {
+    "id": 267592710,
+    "name": "sponsors-api",
+    "full_name": "tj/sponsors-api",
+    "description": "GitHub Sponsor avatar listings in your Readme.md",
+    "stars": 242,
+    "forks": 28,
+    "language": "Go",
+    "owner": "tj",
+    "url": "https://github.com/tj/sponsors-api",
+    "population": 271,
+    "position": [
+      43.50830285473633,
+      -20.578163174537778,
+      147.75057453634747
+    ]
+  },
+  {
+    "id": 261728529,
+    "name": "go-semver",
+    "full_name": "tj/go-semver",
+    "description": "Semver stuff",
+    "stars": 27,
+    "forks": 1,
+    "language": "Go",
+    "owner": "tj",
+    "url": "https://github.com/tj/go-semver",
+    "population": 29,
+    "position": [
+      -78.70330986996663,
+      75.57474259022965,
+      16.927583475148644
+    ]
+  },
+  {
+    "id": 246037989,
+    "name": "elm-live",
+    "full_name": "tj/elm-live",
+    "description": "⚡ A flexible dev server for Elm. Live reload included.",
+    "stars": 2,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "tj",
+    "url": "https://github.com/tj/elm-live",
+    "population": 3,
+    "position": [
+      -51.40971142099087,
+      47.54954362906574,
+      7.454271429195725
+    ]
+  },
+  {
+    "id": 1166652904,
+    "name": "DSStore",
+    "full_name": "sindresorhus/DSStore",
+    "description": "Parse and write macOS .DS_Store files from Swift",
+    "stars": 33,
+    "forks": 0,
+    "language": "Swift",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/DSStore",
+    "population": 34,
+    "position": [
+      -168.90236327333685,
+      79.13830844127241,
+      -93.17318443938491
+    ]
+  },
+  {
+    "id": 1141199228,
+    "name": "is-safe-filename",
+    "full_name": "sindresorhus/is-safe-filename",
+    "description": "Check if a filename is safe to use in a path join operation",
+    "stars": 13,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/is-safe-filename",
+    "population": 16,
+    "position": [
+      95.61505841796168,
+      50.838809506131625,
+      54.819005581509295
+    ]
+  },
+  {
+    "id": 1128524831,
+    "name": "terminal-query",
+    "full_name": "sindresorhus/terminal-query",
+    "description": "Send escape sequences to the terminal and read back responses",
+    "stars": 14,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/terminal-query",
+    "population": 17,
+    "position": [
+      -140.22582689794828,
+      -26.06242038620774,
+      -159.78181932596388
+    ]
+  },
+  {
+    "id": 1127765331,
+    "name": "supports-terminal-graphics",
+    "full_name": "sindresorhus/supports-terminal-graphics",
+    "description": "Detect which terminal graphics protocols are supported (Kitty, iTerm2, Sixel)",
+    "stars": 12,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/supports-terminal-graphics",
+    "population": 15,
+    "position": [
+      156.7558115904652,
+      79.62596640143072,
+      60.5804755327223
+    ]
+  },
+  {
+    "id": 1096934865,
+    "name": "powershell-utils",
+    "full_name": "sindresorhus/powershell-utils",
+    "description": "Utilities for executing PowerShell commands",
+    "stars": 32,
+    "forks": 3,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/powershell-utils",
+    "population": 36,
+    "position": [
+      167.56480486630937,
+      18.170424804843897,
+      115.38399265225951
+    ]
+  },
+  {
+    "id": 1095095206,
+    "name": "is-in-ssh",
+    "full_name": "sindresorhus/is-in-ssh",
+    "description": "Check if the process is running in an SSH session",
+    "stars": 23,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/is-in-ssh",
+    "population": 26,
+    "position": [
+      159.43363766646942,
+      39.69828160528968,
+      -2.7827183003400258
+    ]
+  },
+  {
+    "id": 1094707785,
+    "name": "reveal-file",
+    "full_name": "sindresorhus/reveal-file",
+    "description": "Reveal a file in the system file manager (Finder, Explorer, etc.)",
+    "stars": 60,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/reveal-file",
+    "population": 63,
+    "position": [
+      137.3492768146468,
+      15.945631052498399,
+      1.9180660516160408
+    ]
+  },
+  {
+    "id": 1089049432,
+    "name": "url-extras",
+    "full_name": "sindresorhus/url-extras",
+    "description": "Browser-compatible implementations of some of Node.js' URL utilities",
+    "stars": 24,
+    "forks": 2,
+    "language": "JavaScript",
+    "owner": "sindresorhus",
+    "url": "https://github.com/sindresorhus/url-extras",
+    "population": 27,
+    "position": [
+      -102.51812130430515,
+      77.27521338419305,
+      134.29145989419595
+    ]
+  },
+  {
+    "id": 1158722119,
+    "name": "agent-skills",
+    "full_name": "addyosmani/agent-skills",
+    "description": "Production-grade engineering skills for AI coding agents.",
+    "stars": 61,
+    "forks": 4,
+    "language": "Shell",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "population": 66,
+    "position": [
+      -12.845668977682045,
+      51.11509026987129,
+      1.1967283545802232
+    ]
+  },
+  {
+    "id": 1153028769,
+    "name": "vlc.js",
+    "full_name": "addyosmani/vlc.js",
+    "description": "Experimental VLC for the browser built using a VLC WASM port",
+    "stars": 10,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/vlc.js",
+    "population": 11,
+    "position": [
+      -133.9768685572018,
+      89.7651039425103,
+      81.63458939556793
+    ]
+  },
+  {
+    "id": 1152489918,
+    "name": "webvlc",
+    "full_name": "addyosmani/webvlc",
+    "description": "A minimal VLC port that works in the browser",
+    "stars": 10,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/webvlc",
+    "population": 11,
+    "position": [
+      -111.58235104575223,
+      -25.98374317577474,
+      -85.91560439065233
+    ]
+  },
+  {
+    "id": 1142079963,
+    "name": "pexels-ai-video-downloader",
+    "full_name": "addyosmani/pexels-ai-video-downloader",
+    "description": "Use Gemini to decide which Pexels videos to download for your project",
+    "stars": 11,
+    "forks": 2,
+    "language": "Python",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/pexels-ai-video-downloader",
+    "population": 14,
+    "position": [
+      -45.80137933235493,
+      57.73470125091751,
+      125.43160823371488
+    ]
+  },
+  {
+    "id": 1136782037,
+    "name": "web-quality-skills",
+    "full_name": "addyosmani/web-quality-skills",
+    "description": "Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.",
+    "stars": 1098,
+    "forks": 95,
+    "language": "Shell",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/web-quality-skills",
+    "population": 1194,
+    "position": [
+      -116.73907397106538,
+      -54.28202454517987,
+      -175.91648089839387
+    ]
+  },
+  {
+    "id": 1130223148,
+    "name": "adk-product-engineers",
+    "full_name": "addyosmani/adk-product-engineers",
+    "description": "ADK apps for Product Engineers",
+    "stars": 28,
+    "forks": 6,
+    "language": "Python",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/adk-product-engineers",
+    "population": 35,
+    "position": [
+      93.48862436032252,
+      -40.0616414829662,
+      49.90260165488279
+    ]
+  },
+  {
+    "id": 1116393772,
+    "name": "jarvis",
+    "full_name": "addyosmani/jarvis",
+    "description": "JARVIS built using the Gemini Live API",
+    "stars": 26,
+    "forks": 5,
+    "language": "TypeScript",
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/jarvis",
+    "population": 32,
+    "position": [
+      193.50968162787848,
+      67.03635918925355,
+      93.87495853204415
+    ]
+  },
+  {
+    "id": 1078598180,
+    "name": "gemini-cli-tips",
+    "full_name": "addyosmani/gemini-cli-tips",
+    "description": "Gemini CLI Tips and Tricks",
+    "stars": 2246,
+    "forks": 93,
+    "language": null,
+    "owner": "addyosmani",
+    "url": "https://github.com/addyosmani/gemini-cli-tips",
+    "population": 2340,
+    "position": [
+      -19.875807572882742,
+      -82.18224406115402,
+      67.56948506785774
+    ]
+  },
+  {
+    "id": 1140734776,
+    "name": "agent-skills",
+    "full_name": "paulirish/agent-skills",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": null,
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/agent-skills",
+    "population": 2,
+    "position": [
+      -163.93463856438473,
+      54.04960138694022,
+      183.86064312787954
+    ]
+  },
+  {
+    "id": 1129364905,
+    "name": "gmail.js",
+    "full_name": "paulirish/gmail.js",
+    "description": "Gmail JavaScript API",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/gmail.js",
+    "population": 1,
+    "position": [
+      -129.29353159427387,
+      14.154894180360023,
+      -129.83934511900657
+    ]
+  },
+  {
+    "id": 1124979960,
+    "name": "viztracer",
+    "full_name": "paulirish/viztracer",
+    "description": "A debugging and profiling tool that can trace and visualize python code execution",
+    "stars": 1,
+    "forks": 0,
+    "language": null,
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/viztracer",
+    "population": 2,
+    "position": [
+      107.60810266330108,
+      98.59400000809985,
+      60.714703093005525
+    ]
+  },
+  {
+    "id": 1124423745,
+    "name": "NeMo",
+    "full_name": "paulirish/NeMo",
+    "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/NeMo",
+    "population": 1,
+    "position": [
+      16.012183361058607,
+      -53.59186907189315,
+      -28.75099838612254
+    ]
+  },
+  {
+    "id": 1122052369,
+    "name": "markpaste",
+    "full_name": "paulirish/markpaste",
+    "description": "Select stuff in the browser, copy, paste it here, and we'll clean it and markdown it  for pasting to an editor, Docs, Gmail, etc",
+    "stars": 11,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/markpaste",
+    "population": 13,
+    "position": [
+      83.62616961462433,
+      76.11375073368035,
+      31.225689458192285
+    ]
+  },
+  {
+    "id": 1111392328,
+    "name": "Stream-Deck-Gemini-Live",
+    "full_name": "paulirish/Stream-Deck-Gemini-Live",
+    "description": "Talk to Gemini live from a browser tab, controlled with the Elgato Stream Deck v2",
+    "stars": 3,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/Stream-Deck-Gemini-Live",
+    "population": 4,
+    "position": [
+      192.98622777138235,
+      -32.25724112303507,
+      127.2473566752896
+    ]
+  },
+  {
+    "id": 1108667739,
+    "name": "pandoc-wasm",
+    "full_name": "paulirish/pandoc-wasm",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "HTML",
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/pandoc-wasm",
+    "population": 2,
+    "position": [
+      -198.34582679140925,
+      19.398576828779348,
+      -106.8842585636217
+    ]
+  },
+  {
+    "id": 1106784834,
+    "name": "Scriberr",
+    "full_name": "paulirish/Scriberr",
+    "description": "Self-hosted AI audio transcription",
+    "stars": 3,
+    "forks": 0,
+    "language": "Go",
+    "owner": "paulirish",
+    "url": "https://github.com/paulirish/Scriberr",
+    "population": 4,
+    "position": [
+      111.44625621352785,
+      88.94860866189411,
+      165.75068768395357
+    ]
+  },
+  {
+    "id": 1114110864,
+    "name": "prism",
+    "full_name": "taylorotwell/prism",
+    "description": "A unified interface for working with LLMs in Laravel",
+    "stars": 9,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/prism",
+    "population": 10,
+    "position": [
+      -38.30339970124186,
+      -19.604708667835922,
+      -105.90380474237833
+    ]
+  },
+  {
+    "id": 996979747,
+    "name": "laravel",
+    "full_name": "taylorotwell/laravel",
+    "description": "The official Laravel integration for the PHP MCP Server package.",
+    "stars": 21,
+    "forks": 1,
+    "language": null,
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/laravel",
+    "population": 23,
+    "position": [
+      193.06157255800125,
+      -21.746143361872903,
+      -149.9714494435958
+    ]
+  },
+  {
+    "id": 938435274,
+    "name": "taylor.laravel.cloud",
+    "full_name": "taylorotwell/taylor.laravel.cloud",
+    "description": null,
+    "stars": 11,
+    "forks": 0,
+    "language": "PHP",
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/taylor.laravel.cloud",
+    "population": 12,
+    "position": [
+      177.1473745709195,
+      65.74180177315232,
+      -33.02610821226768
+    ]
+  },
+  {
+    "id": 824286486,
+    "name": "framework",
+    "full_name": "taylorotwell/framework",
+    "description": "The Laravel Framework.",
+    "stars": 38,
+    "forks": 1,
+    "language": null,
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/framework",
+    "population": 40,
+    "position": [
+      155.12282210132548,
+      81.27828553090532,
+      79.65153338448249
+    ]
+  },
+  {
+    "id": 712525936,
+    "name": "agent",
+    "full_name": "taylorotwell/agent",
+    "description": "👮 A PHP desktop/mobile user agent parser with support for Laravel, based on Mobiledetect",
+    "stars": 26,
+    "forks": 2,
+    "language": null,
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/agent",
+    "population": 29,
+    "position": [
+      -18.44896399261211,
+      -85.97262285207994,
+      -117.31947340341068
+    ]
+  },
+  {
+    "id": 671084642,
+    "name": "livewire",
+    "full_name": "taylorotwell/livewire",
+    "description": "A full-stack framework for Laravel that takes the pain out of building dynamic UIs.",
+    "stars": 37,
+    "forks": 1,
+    "language": null,
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/livewire",
+    "population": 39,
+    "position": [
+      -180.89575001211574,
+      1.183813188845173,
+      -40.710692055063106
+    ]
+  },
+  {
+    "id": 606159356,
+    "name": "laravel-blade",
+    "full_name": "taylorotwell/laravel-blade",
+    "description": "This package adds syntax definitions for the Laravel Blade engine.",
+    "stars": 19,
+    "forks": 2,
+    "language": null,
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/laravel-blade",
+    "population": 22,
+    "position": [
+      -91.46882872459585,
+      -12.555353398229352,
+      -183.11023109759282
+    ]
+  },
+  {
+    "id": 499292295,
+    "name": "vapor-fresh-test",
+    "full_name": "taylorotwell/vapor-fresh-test",
+    "description": null,
+    "stars": 7,
+    "forks": 2,
+    "language": "PHP",
+    "owner": "taylorotwell",
+    "url": "https://github.com/taylorotwell/vapor-fresh-test",
+    "population": 10,
+    "position": [
+      -110.8235664312902,
+      -97.901411219889,
+      -80.76961190406023
+    ]
+  },
+  {
+    "id": 1164959171,
+    "name": "ZOT",
+    "full_name": "antirez/ZOT",
+    "description": "ZOT is a Z80, ZX Spectrum 48k and CP/M emulator",
+    "stars": 44,
+    "forks": 6,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/ZOT",
+    "population": 51,
+    "position": [
+      -27.88781509160101,
+      -50.77802860997775,
+      -138.68291562409345
+    ]
+  },
+  {
+    "id": 1164091900,
+    "name": "PixelWall",
+    "full_name": "antirez/PixelWall",
+    "description": "Collection of programs that generate animations to project onto a pixel wall.",
+    "stars": 2,
+    "forks": 0,
+    "language": null,
+    "owner": "antirez",
+    "url": "https://github.com/antirez/PixelWall",
+    "population": 3,
+    "position": [
+      88.2536232968377,
+      70.46242407092032,
+      63.18110416614013
+    ]
+  },
+  {
+    "id": 1156359631,
+    "name": "qwen-asr",
+    "full_name": "antirez/qwen-asr",
+    "description": "C inference for Qwen3-ASR 0.6b and 1.7b transcriptions models",
+    "stars": 440,
+    "forks": 42,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/qwen-asr",
+    "population": 483,
+    "position": [
+      16.60241950207224,
+      56.23011339589383,
+      189.03683230943722
+    ]
+  },
+  {
+    "id": 1150763716,
+    "name": "voxtral.c",
+    "full_name": "antirez/voxtral.c",
+    "description": "Pure C inference of Mistral Voxtral Realtime 4B speech to text model",
+    "stars": 1470,
+    "forks": 94,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/voxtral.c",
+    "population": 1565,
+    "position": [
+      -54.33362084780286,
+      5.812576664460911,
+      -67.17021180381666
+    ]
+  },
+  {
+    "id": 1148766359,
+    "name": "tgterm",
+    "full_name": "antirez/tgterm",
+    "description": "Control your MacOS terminals via Telegram, for fun coding agents interaction and profit",
+    "stars": 208,
+    "forks": 14,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/tgterm",
+    "population": 223,
+    "position": [
+      18.81067128553804,
+      75.58355868839249,
+      191.2194532979683
+    ]
+  },
+  {
+    "id": 1143590265,
+    "name": "whisperbot",
+    "full_name": "antirez/whisperbot",
+    "description": "Telegram bot that transcribes audio messages via whisper.cpp",
+    "stars": 119,
+    "forks": 7,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/whisperbot",
+    "population": 127,
+    "position": [
+      140.8772827992082,
+      96.5857949024596,
+      -146.61741189026208
+    ]
+  },
+  {
+    "id": 1136984342,
+    "name": "iris.c",
+    "full_name": "antirez/iris.c",
+    "description": "Flux 2 image generation model pure C inference",
+    "stars": 1875,
+    "forks": 127,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/iris.c",
+    "population": 2003,
+    "position": [
+      -19.087712044869942,
+      5.869480071840005,
+      150.06389995243924
+    ]
+  },
+  {
+    "id": 1131880432,
+    "name": "gte-pure-C",
+    "full_name": "antirez/gte-pure-C",
+    "description": "Pure C inference for the GTE Small embedding model",
+    "stars": 103,
+    "forks": 7,
+    "language": "C",
+    "owner": "antirez",
+    "url": "https://github.com/antirez/gte-pure-C",
+    "population": 111,
+    "position": [
+      53.62576355332731,
+      59.30198521246224,
+      61.78125407319017
+    ]
+  },
+  {
+    "id": 38707618,
+    "name": "Sample-Jekyll-Site",
+    "full_name": "defunkt/Sample-Jekyll-Site",
+    "description": "A simplistic site for Jekyll",
+    "stars": 2,
+    "forks": 2,
+    "language": "CSS",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/Sample-Jekyll-Site",
+    "population": 5,
+    "position": [
+      -130.8186888427768,
+      11.85560271843964,
+      -122.28071338639603
+    ]
+  },
+  {
+    "id": 36093677,
+    "name": "multilanguage_middleman_boilerplate",
+    "full_name": "defunkt/multilanguage_middleman_boilerplate",
+    "description": "Base code for creating a multi-language blog site with Middleman",
+    "stars": 3,
+    "forks": 1,
+    "language": "Ruby",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/multilanguage_middleman_boilerplate",
+    "population": 5,
+    "position": [
+      15.211592461321288,
+      -0.8264833185608111,
+      -189.75354721088823
+    ]
+  },
+  {
+    "id": 34347174,
+    "name": "whitespace",
+    "full_name": "defunkt/whitespace",
+    "description": "It strips whitespace. That's it.",
+    "stars": 7,
+    "forks": 1,
+    "language": "Ruby",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/whitespace",
+    "population": 9,
+    "position": [
+      70.55686004660933,
+      -53.03371923675613,
+      -28.26366482991194
+    ]
+  },
+  {
+    "id": 28881925,
+    "name": "github-gmail",
+    "full_name": "defunkt/github-gmail",
+    "description": ":love_letter: Open GitHub notifications with shortcuts in Gmail.",
+    "stars": 9,
+    "forks": 3,
+    "language": "JavaScript",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/github-gmail",
+    "population": 13,
+    "position": [
+      -122.03372119585953,
+      22.283786585246457,
+      42.65776689669485
+    ]
+  },
+  {
+    "id": 27507333,
+    "name": "god",
+    "full_name": "defunkt/god",
+    "description": "Ruby process monitor",
+    "stars": 1,
+    "forks": 1,
+    "language": "Ruby",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/god",
+    "population": 3,
+    "position": [
+      72.2115833311178,
+      88.8769571411105,
+      142.19362828096126
+    ]
+  },
+  {
+    "id": 25540810,
+    "name": "git",
+    "full_name": "defunkt/git",
+    "description": "Git Source Code Mirror - This is a publish-only repository and all pull requests are ignored. Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
+    "stars": 4,
+    "forks": 2,
+    "language": null,
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/git",
+    "population": 7,
+    "position": [
+      -146.64130045244477,
+      -82.44462168086622,
+      -189.84903355451053
+    ]
+  },
+  {
+    "id": 18570642,
+    "name": "d3",
+    "full_name": "defunkt/d3",
+    "description": "A JavaScript visualization library for HTML and SVG.",
+    "stars": 4,
+    "forks": 1,
+    "language": "JavaScript",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/d3",
+    "population": 6,
+    "position": [
+      -171.40088038718284,
+      -8.596482798161675,
+      56.51301193979634
+    ]
+  },
+  {
+    "id": 17224877,
+    "name": "Zen",
+    "full_name": "defunkt/Zen",
+    "description": "Distraction free writing for Atom.",
+    "stars": 192,
+    "forks": 52,
+    "language": "CoffeeScript",
+    "owner": "defunkt",
+    "url": "https://github.com/defunkt/Zen",
+    "population": 245,
+    "position": [
+      8.073679729340189,
+      -9.104053178081806,
+      101.87607710330084
+    ]
+  },
+  {
+    "id": 695297930,
+    "name": "rw-test-mailer",
+    "full_name": "mojombo/rw-test-mailer",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": null,
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/rw-test-mailer",
+    "population": 2,
+    "position": [
+      31.262642408455665,
+      28.9948448700208,
+      195.419778685478
+    ]
+  },
+  {
+    "id": 642990334,
+    "name": "JLC-Plugin-for-KiCad",
+    "full_name": "mojombo/JLC-Plugin-for-KiCad",
+    "description": "Fabrication Toolkit - An JLC PCB Plugin for KiCad ",
+    "stars": 2,
+    "forks": 0,
+    "language": null,
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/JLC-Plugin-for-KiCad",
+    "population": 3,
+    "position": [
+      42.78782670072516,
+      62.288061695821725,
+      -66.33238767615657
+    ]
+  },
+  {
+    "id": 497158296,
+    "name": "Syntax",
+    "full_name": "mojombo/Syntax",
+    "description": "A website for the Syntax Podcast",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/Syntax",
+    "population": 1,
+    "position": [
+      47.1152790018218,
+      33.340725398089745,
+      -185.79763218533333
+    ]
+  },
+  {
+    "id": 416498785,
+    "name": "WorldAfterCapital",
+    "full_name": "mojombo/WorldAfterCapital",
+    "description": "Technological progress has shifted scarcity for humanity.",
+    "stars": 2,
+    "forks": 2,
+    "language": null,
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/WorldAfterCapital",
+    "population": 5,
+    "position": [
+      27.51556377009763,
+      79.64602685275466,
+      -25.61497167531961
+    ]
+  },
+  {
+    "id": 267498118,
+    "name": "mojombo",
+    "full_name": "mojombo/mojombo",
+    "description": null,
+    "stars": 2,
+    "forks": 1,
+    "language": null,
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/mojombo",
+    "population": 4,
+    "position": [
+      111.6939211402424,
+      -35.37914805694826,
+      57.981214083673564
+    ]
+  },
+  {
+    "id": 156953038,
+    "name": "docz-website",
+    "full_name": "mojombo/docz-website",
+    "description": null,
+    "stars": 1,
+    "forks": 0,
+    "language": "TypeScript",
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/docz-website",
+    "population": 2,
+    "position": [
+      69.40461914521974,
+      -79.74998796293224,
+      79.09670008787187
+    ]
+  },
+  {
+    "id": 126398279,
+    "name": "jamstack.org",
+    "full_name": "mojombo/jamstack.org",
+    "description": "The JAMStack site",
+    "stars": 4,
+    "forks": 0,
+    "language": "JavaScript",
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/jamstack.org",
+    "population": 5,
+    "position": [
+      -172.37469053741626,
+      -19.715600651825007,
+      -68.87516295031703
+    ]
+  },
+  {
+    "id": 78323709,
+    "name": "toml-test",
+    "full_name": "mojombo/toml-test",
+    "description": "A language agnostic test suite for TOML parsers.",
+    "stars": 0,
+    "forks": 2,
+    "language": "Go",
+    "owner": "mojombo",
+    "url": "https://github.com/mojombo/toml-test",
+    "population": 3,
+    "position": [
+      -188.00705922467637,
+      -39.87262019029143,
+      149.5057383474169
+    ]
+  },
+  {
+    "id": 1170886243,
+    "name": "sir-mix-a-layout",
+    "full_name": "schacon/sir-mix-a-layout",
+    "description": "macos window manager, specifically for screencasting",
+    "stars": 1,
+    "forks": 0,
+    "language": "Swift",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/sir-mix-a-layout",
+    "population": 2,
+    "position": [
+      22.5369031000489,
+      13.39902290120607,
+      -54.13488111198399
+    ]
+  },
+  {
+    "id": 1150430514,
+    "name": "piper",
+    "full_name": "schacon/piper",
+    "description": "local only chat cli",
+    "stars": 0,
+    "forks": 0,
+    "language": "Rust",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/piper",
+    "population": 1,
+    "position": [
+      -167.06672433087252,
+      32.454034850500776,
+      188.58543711887873
+    ]
+  },
+  {
+    "id": 1148589308,
+    "name": "minus",
+    "full_name": "schacon/minus",
+    "description": "An asynchronous, runtime data feedable terminal paging library for Rust",
+    "stars": 0,
+    "forks": 0,
+    "language": "Rust",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/minus",
+    "population": 1,
+    "position": [
+      150.1148553868192,
+      42.022315917286114,
+      189.42001701923238
+    ]
+  },
+  {
+    "id": 1135701175,
+    "name": "boost-your-ai",
+    "full_name": "schacon/boost-your-ai",
+    "description": "Claude Code skill marketplace for AI-assisted development",
+    "stars": 1,
+    "forks": 0,
+    "language": null,
+    "owner": "schacon",
+    "url": "https://github.com/schacon/boost-your-ai",
+    "population": 2,
+    "position": [
+      -8.15404835493565,
+      54.614192813872855,
+      -72.44711247190993
+    ]
+  },
+  {
+    "id": 1094070204,
+    "name": "gitbutler-gerrit",
+    "full_name": "schacon/gitbutler-gerrit",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": "Rust",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/gitbutler-gerrit",
+    "population": 1,
+    "position": [
+      19.578080020708377,
+      95.01972538621581,
+      47.77679065316818
+    ]
+  },
+  {
+    "id": 1085872615,
+    "name": "ansi-senor",
+    "full_name": "schacon/ansi-senor",
+    "description": null,
+    "stars": 4,
+    "forks": 0,
+    "language": "Rust",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/ansi-senor",
+    "population": 5,
+    "position": [
+      0.6396247738618577,
+      94.91231213602096,
+      180.52017886386585
+    ]
+  },
+  {
+    "id": 1063730919,
+    "name": "slidetty",
+    "full_name": "schacon/slidetty",
+    "description": "cli slideshows",
+    "stars": 27,
+    "forks": 1,
+    "language": "Go",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/slidetty",
+    "population": 29,
+    "position": [
+      -172.08866567213005,
+      36.94060566933865,
+      -60.41608308333366
+    ]
+  },
+  {
+    "id": 1040088233,
+    "name": "homebrew-cask",
+    "full_name": "schacon/homebrew-cask",
+    "description": "🍻 A CLI workflow for the administration of macOS applications distributed as binaries",
+    "stars": 1,
+    "forks": 0,
+    "language": "Ruby",
+    "owner": "schacon",
+    "url": "https://github.com/schacon/homebrew-cask",
+    "population": 2,
+    "position": [
+      85.57425508077046,
+      -16.28901019904765,
+      190.51614479126906
+    ]
+  },
+  {
+    "id": 1171573062,
+    "name": "swift-embeddings",
+    "full_name": "mattt/swift-embeddings",
+    "description": "Run embedding models locally in Swift using MLTensor.",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "mattt",
+    "url": "https://github.com/mattt/swift-embeddings",
+    "population": 1,
+    "position": [
+      165.39990810203778,
+      95.783207815477,
+      -182.93103693450084
+    ]
+  },
+  {
+    "id": 1152768217,
+    "name": "swift-xgrammar",
+    "full_name": "mattt/swift-xgrammar",
+    "description": "A Swift package for grammar-guided text generation, powered by xgrammar",
+    "stars": 11,
+    "forks": 0,
+    "language": "Swift",
+    "owner": "mattt",
+    "url": "https://github.com/mattt/swift-xgrammar",
+    "population": 12,
+    "position": [
+      -92.65872449315484,
+      -38.30227845777987,
+      -51.87624310543999
+    ]
+  },
+  {
+    "id": 1148876358,
+    "name": "newage",
+    "full_name": "mattt/newage",
+    "description": "WIP",
+    "stars": 2,
+    "forks": 0,
+    "language": "HTML",
+    "owner": "mattt",
+    "url": "https://github.com/mattt/newage",
+    "population": 3,
+    "position": [
+      -138.16012299624623,
+      64.29368658745771,
+      135.39910977681762
+    ]
+  },
+  {
+    "id": 1138590107,
+    "name": "mattt",
+    "full_name": "mattt/mattt",
+    "description": null,
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "mattt",
+    "url": "https://github.com/mattt/mattt",
+    "population": 1,
+    "position": [
+      -126.82990241430332,
+      26.92519072638584,
+      82.42770291570567
+    ]
+  },
+  {
+    "id": 1133709226,
+    "name": "swift-xet",
+    "full_name": "mattt/swift-xet",
+    "description": "A Swift implementation of the Xet protocol",
+    "stars": 20,
+    "forks": 1,
+    "language": "Swift",
+    "owner": "mattt",
+    "url": "https://github.com/mattt/swift-xet",
+    "population": 22,
+    "position": [
+      168.2774061371398,
+      -59.30186701962605,
+      163.37586476768305
+    ]
+  },
+  {
+    "id": 1131110032,
+    "name": "swift-yyjson-benchmark",
+    "full_name": "mattt/swift-yyjson-benchmark",
+    "description": "Benchmarks for swift-yyjson, comparing performance against Foundation's JSON APIs",
+    "stars": 4,
+    "forks": 0,
+    "language": "Swift",
+    "owner": "mattt",
+    "url": "https://github.com/mattt/swift-yyjson-benchmark",
+    "population": 5,
+    "position": [
+      -83.66281559231119,
+      -15.214161715309604,
+      -3.9668389565537865
+    ]
+  },
+  {
+    "id": 1130594395,
+    "name": "yyjson",
+    "full_name": "mattt/yyjson",
+    "description": "The fastest JSON library in C",
+    "stars": 0,
+    "forks": 0,
+    "language": null,
+    "owner": "mattt",
+    "url": "https://github.com/mattt/yyjson",
+    "population": 1,
+    "position": [
+      -132.36302235663481,
+      -5.622716346235945,
+      151.91491595304728
+    ]
+  },
+  {
+    "id": 1130499626,
+    "name": "git-snapshot-import",
+    "full_name": "mattt/git-snapshot-import",
+    "description": "Convert timestamped directory snapshots into Git commits.",
+    "stars": 2,
+    "forks": 0,
+    "language": "Go",
+    "owner": "mattt",
+    "url": "https://github.com/mattt/git-snapshot-import",
+    "population": 3,
+    "position": [
+      -46.07482040927371,
+      -61.02433927829027,
+      53.5220118484653
+    ]
+  }
+]
